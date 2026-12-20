@@ -24,18 +24,18 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/hash/lers-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-lers-backend-dark.svg"><img src="profile/cards/project-lers-backend-light.svg" alt="Project lers-backend" width="49%"></picture></a>
-<a href="https://github.com/hash/lers-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-lers-frontend-dark.svg"><img src="profile/cards/project-lers-frontend-light.svg" alt="Project lers-frontend" width="49%"></picture></a>
+<a href="https://github.com/hash338/lers-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-lers-backend-dark.svg"><img src="profile/cards/project-lers-backend-light.svg" alt="Project lers-backend" width="49%"></picture></a>
+<a href="https://github.com/hash338/lers-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-lers-frontend-dark.svg"><img src="profile/cards/project-lers-frontend-light.svg" alt="Project lers-frontend" width="49%"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/hash/s-kitchen"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-s-kitchen-dark.svg"><img src="profile/cards/project-s-kitchen-light.svg" alt="Project s-kitchen" width="49%"></picture></a>
-<a href="https://github.com/hash/hasan-bank"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-hasan-bank-dark.svg"><img src="profile/cards/project-hasan-bank-light.svg" alt="Project hasan-bank" width="49%"></picture></a>
+<a href="https://github.com/hash338/s-kitchen"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-s-kitchen-dark.svg"><img src="profile/cards/project-s-kitchen-light.svg" alt="Project s-kitchen" width="49%"></picture></a>
+<a href="https://github.com/hash338/hasan-bank"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-hasan-bank-dark.svg"><img src="profile/cards/project-hasan-bank-light.svg" alt="Project hasan-bank" width="49%"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/hash/x0-game"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-x0-game-dark.svg"><img src="profile/cards/project-x0-game-light.svg" alt="Project x0-game" width="49%"></picture></a>
-<a href="https://github.com/hash/dama-game"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-dama-game-dark.svg"><img src="profile/cards/project-dama-game-light.svg" alt="Project dama-game" width="49%"></picture></a>
+<a href="https://github.com/hash338/x0-game"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-x0-game-dark.svg"><img src="profile/cards/project-x0-game-light.svg" alt="Project x0-game" width="49%"></picture></a>
+<a href="https://github.com/hash338/dama-game"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-dama-game-dark.svg"><img src="profile/cards/project-dama-game-light.svg" alt="Project dama-game" width="49%"></picture></a>
 </p>
 
 <p align="center">
