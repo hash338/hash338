@@ -1,0 +1,44 @@
+{
+  "username": "hash",
+  "name": "HASAN",
+  "fullName": "Hasan Mohamad Younes",
+  "role": "Full-stack web and app developer",
+  "tagline": "Computer Science graduate / Cyber security trainee",
+  "location": "Lebanon",
+  "about": [
+    { "msg": "feat: building full-stack web and mobile apps", "date": "today" },
+    { "msg": "learn: training in cyber security", "date": "this week" },
+    { "msg": "done: finished my Computer Science degree", "date": "recently" },
+    { "msg": "init: wrote my first line of code", "date": "day one" }
+  ],
+  "stack": [
+    { "name": "Expo", "slug": "expo" },
+    { "name": "HTML", "slug": "html5" },
+    { "name": "CSS", "slug": "css" },
+    { "name": "React", "slug": "react" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "Python", "slug": "python" },
+    { "name": "C#", "slug": "csharp" },
+    { "name": "Dart", "slug": "dart" },
+    { "name": "Flutter", "slug": "flutter" },
+    { "name": "GSAP", "slug": "gsap" },
+    { "name": "Laravel", "slug": "laravel" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Express", "slug": "express" }
+  ],
+  "projects": [
+    { "repo": "lers-backend", "description": "", "tags": [] },
+    { "repo": "lers-frontend", "description": "", "tags": [] },
+    { "repo": "s-kitchen", "description": "", "tags": [] },
+    { "repo": "hasan-bank", "description": "", "tags": [] },
+    { "repo": "x0-game", "description": "", "tags": [] },
+    { "repo": "dama-game", "description": "", "tags": [] }
+  ],
+  "links": [
+    { "kind": "portfolio", "label": "Portfolio", "sub": "hasanyounes.lovable.app", "url": "https://hasanyounes.lovable.app" },
+    { "kind": "linkedin", "label": "LinkedIn", "sub": "hasann-younes", "url": "https://www.linkedin.com/in/hasann-younes" },
+    { "kind": "instagram", "label": "Instagram", "sub": "@hasan._.younes", "url": "https://www.instagram.com/hasan._.younes" },
+    { "kind": "email", "label": "Email", "sub": "hasanyounes5412@gmail.com", "url": "mailto:hasanyounes5412@gmail.com" }
+  ]
+}
